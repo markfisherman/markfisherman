@@ -2,7 +2,7 @@
 
 ## About Me
 
-<img align="right" src="assets/pixel-study.svg" width="220" alt="Pixel art data science workspace">
+<img align="right" src="assets/rainy-workspace.png.png" width="220" alt="3D pixel art rainy night data science workspace">
 
 目前就讀輔仁大學統計資訊學系四年級，對統計建模、資料分析及機器學習有濃厚的興趣。
 
