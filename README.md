@@ -20,7 +20,7 @@
 
 ## Technical Skills
 
-<table><tr><td width="50%"><h3>Programming</h3>R · Python</td><td width="50%"><h3>Database</h3>SQL Server</td></tr><tr><td><h3>Statistics</h3>Statistical Modeling · Regression Analysis · Time Series Analysis (ARIMA, SARIMA)</td><td><h3>Machine Learning</h3>Random Forest · XGBoost · Decision Tree · LSTM</td></tr><tr><td><h3>Data Visualization</h3>Power BI</td><td><h3>Productivity</h3>Word · PowerPoint · Canva</td></tr></table>
+<table><tr><td width="50%"><h3><img src="assets/skills/programming.svg" width="30" height="30" alt=""> Programming</h3>R · Python</td><td width="50%"><h3><img src="assets/skills/database.svg" width="30" height="30" alt=""> Database</h3>SQL Server</td></tr><tr><td><h3><img src="assets/skills/statistics.svg" width="30" height="30" alt=""> Statistics</h3>Statistical Modeling · Regression Analysis · Time Series Analysis (ARIMA, SARIMA)</td><td><h3><img src="assets/skills/machine-learning.svg" width="30" height="30" alt=""> Machine Learning</h3>Random Forest · XGBoost · Decision Tree · LSTM</td></tr><tr><td><h3><img src="assets/skills/visualization.svg" width="30" height="30" alt=""> Data Visualization</h3>Power BI</td><td><h3><img src="assets/skills/productivity.svg" width="30" height="30" alt=""> Productivity</h3>Word · PowerPoint · Canva</td></tr></table>
 
 ## Relevant Coursework
 
