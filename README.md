@@ -10,8 +10,6 @@
 
 這個 GitHub 主要用來記錄我的學習歷程、課程作業、專題研究及自主資料分析成果。
 
-[機器學習課程作業](https://github.com/markfisherman/ML-learning) · [Git 與 HTML 練習](https://github.com/markfisherman/git-tutorial)
-
 <br clear="right">
 
 ## 02｜Education｜學歷
