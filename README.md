@@ -21,8 +21,8 @@
 | Programming | R、Python |
 | Database | SQL Server |
 | Data Visualization | Power BI |
-| Statistics | Statistical Modeling、Regression Analysis |
-| Machine Learning | Random Forest、XGBoost、Decision Tree |
+| Statistics | Statistical Modeling、Regression Analysis、Time Series Analysis（ARIMA、SARIMA） |
+| Machine Learning | Random Forest、XGBoost、Decision Tree、LSTM |
 | Productivity | Word、PowerPoint、Canva |
 
 ## 📚 Relevant Coursework｜相關修課
@@ -69,11 +69,21 @@
 
 建立餐廳訂單管理相關資料庫系統。
 
+### 07｜臺灣製造業生產指數預測
+*時間序列分析 × 機器學習*
+
+使用1982年至2026年的539筆月資料，以 R 與 Python 建立 Naive、SARIMA 與 LSTM 模型，比較固定起點24步預測及滾動單步預測的績效。實證結果顯示，SARIMA 在固定起點預測的 RMSE 較 Naive 降低約16.65%，而滾動單步預測以 Naive 表現最佳。
+
+**Methods:** SARIMA · LSTM · Naive · ADF / KPSS · Rolling Forecast · MAE / RMSE / MAPE / MASE
+
+[查看完整專案與程式碼](https://github.com/markfisherman/ML-learning/tree/main/Time%20series%20model)
+
 ## 📂 Machine Learning Portfolio｜機器學習成果
 
 | 項目 | 連結 |
 | --- | --- |
 | 機器學習課程作業 | [ML-learning](https://github.com/markfisherman/ML-learning) |
+| 時間序列預測專案 | [SARIMA & LSTM](https://github.com/markfisherman/ML-learning/tree/main/Time%20series%20model) |
 | 自主資料分析 | 準備中 |
 | Git 與 HTML 練習 | [git-tutorial](https://github.com/markfisherman/git-tutorial) |
 
