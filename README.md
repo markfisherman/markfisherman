@@ -83,8 +83,7 @@
 | 項目 | 連結 |
 | --- | --- |
 | 機器學習課程作業 | [ML-learning](https://github.com/markfisherman/ML-learning) |
-| 時間序列預測專案 | [SARIMA & LSTM](https://github.com/markfisherman/ML-learning/tree/main/Time%20series%20model) |
-| 自主資料分析 | 準備中 |
+| 自主資料分析 | [臺灣製造業生產指數預測（SARIMA & LSTM）](https://github.com/markfisherman/ML-learning/tree/main/Time%20series%20model) |
 | Git 與 HTML 練習 | [git-tutorial](https://github.com/markfisherman/git-tutorial) |
 
 ## 🏆 Activities & Certificates｜活動與證照
